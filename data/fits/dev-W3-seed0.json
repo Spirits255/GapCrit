@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "global_step": 2368,
+  "expected_steps": 2368,
+  "epoch": 8.0,
+  "stats": {
+    "dev": {
+      "examples": 39,
+      "field_text_tokens": {
+        "concrete_evidence": 7584,
+        "repair_plan": 8921,
+        "root_cause": 5650
+      },
+      "field_token_scope": "independent raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 2112,
+      "over_legacy_2048": 9,
+      "target_tokens": 22859,
+      "truncated_targets": 0
+    },
+    "train": {
+      "examples": 296,
+      "field_text_tokens": {
+        "concrete_evidence": 51723,
+        "repair_plan": 59921,
+        "root_cause": 39210
+      },
+      "field_token_scope": "independent raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 2112,
+      "over_legacy_2048": 51,
+      "target_tokens": 156326,
+      "truncated_targets": 0
+    }
+  },
+  "library_versions": {
+    "bitsandbytes": "0.44.1",
+    "peft": "0.13.2",
+    "torch": "2.4.1",
+    "transformers": "4.46.3"
+  },
+  "adapter_sha256": "5b607e4db86f1707fb876650b6182b893d004247ac45afe75f3be9f5e1f4fa16",
+  "duration_seconds": 2396.818479883019,
+  "eval_metrics": {
+    "epoch": 8.0,
+    "eval_loss": 1.7018282413482666,
+    "eval_runtime": 14.0432,
+    "eval_samples_per_second": 2.777,
+    "eval_steps_per_second": 2.777
+  },
+  "train_metrics": {
+    "epoch": 8.0,
+    "total_flos": 1.5640308108214272e+17,
+    "train_loss": 0.34666851177698355,
+    "train_runtime": 2369.6698,
+    "train_samples_per_second": 0.999,
+    "train_steps_per_second": 0.999
+  },
+  "source_sha256": "241c83046c5f6677a4b226910c8697243296e9d9ff23f1a74540b6c165d7b6f7",
+  "config": {
+    "correction": false,
+    "epochs": 8,
+    "gradient_accumulation_steps": 1,
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "legacy_max_length": 2048,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_r": 16,
+    "loss_weights": "per-row relative weights normalized on frozen train to sum170",
+    "lr_scheduler_type": "linear",
+    "max_grad_norm": 1.0,
+    "max_length": 2112,
+    "max_length_reason": "additional format wrapper only; no truncation or input-content modification",
+    "operation": "native-edp-dev-only-weight-search-v1",
+    "optimizer": "adamw_torch",
+    "outcome": false,
+    "per_device_train_batch_size": 1,
+    "quantization": "nf4_double_quant_bfloat16",
+    "selection": "final epoch, fixed previously selected learning rate; no new learning-rate search",
+    "shuffle": "Trainer seeded RandomSampler",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "target_token_budget": 1250608,
+    "warmup_steps": 0,
+    "weight_decay": 0.0
+  },
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "dataset": "dev-W3"
+}

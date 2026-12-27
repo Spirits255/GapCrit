@@ -1,0 +1,192 @@
+{
+  "best_dev_point_estimate": "W3",
+  "groups": {
+    "W0": {
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "delta_pass1_pp": 0.0,
+      "pass1_mean": 0.46880000000000005,
+      "pass1_sd": 0.004233202097703361,
+      "pass5_mean": 0.6426666666666667,
+      "per_seed": [
+        {
+          "covered": 82,
+          "pass1": 0.4704000000000001,
+          "pass5": 0.656,
+          "pass_at_k": [
+            0.4704000000000001,
+            0.5631999999999999,
+            0.608,
+            0.6351999999999998,
+            0.656
+          ],
+          "successes": 294,
+          "tasks": 125
+        },
+        {
+          "covered": 79,
+          "pass1": 0.47200000000000003,
+          "pass5": 0.632,
+          "pass_at_k": [
+            0.47200000000000003,
+            0.5552,
+            0.5912000000000001,
+            0.6127999999999998,
+            0.632
+          ],
+          "successes": 295,
+          "tasks": 125
+        },
+        {
+          "covered": 80,
+          "pass1": 0.464,
+          "pass5": 0.64,
+          "pass_at_k": [
+            0.464,
+            0.552,
+            0.5952000000000003,
+            0.6207999999999999,
+            0.64
+          ],
+          "successes": 290,
+          "tasks": 125
+        }
+      ]
+    },
+    "W3": {
+      "ci95_pp": [
+        -0.48000000000000004,
+        2.2933333333333334
+      ],
+      "delta_pass1_pp": 0.8,
+      "pass1_mean": 0.4768,
+      "pass1_sd": 3.204937810639273e-17,
+      "pass5_mean": 0.6293333333333333,
+      "per_seed": [
+        {
+          "covered": 79,
+          "pass1": 0.4768,
+          "pass5": 0.632,
+          "pass_at_k": [
+            0.4768,
+            0.5656,
+            0.604,
+            0.6224,
+            0.632
+          ],
+          "successes": 298,
+          "tasks": 125
+        },
+        {
+          "covered": 78,
+          "pass1": 0.47680000000000006,
+          "pass5": 0.624,
+          "pass_at_k": [
+            0.47680000000000006,
+            0.5576,
+            0.5928,
+            0.6112,
+            0.624
+          ],
+          "successes": 298,
+          "tasks": 125
+        },
+        {
+          "covered": 79,
+          "pass1": 0.4768,
+          "pass5": 0.632,
+          "pass_at_k": [
+            0.4768,
+            0.5624,
+            0.5976,
+            0.6175999999999999,
+            0.632
+          ],
+          "successes": 298,
+          "tasks": 125
+        }
+      ]
+    },
+    "W6": {
+      "ci95_pp": [
+        -0.42666666666666675,
+        1.5999999999999999
+      ],
+      "delta_pass1_pp": 0.5333333333333333,
+      "pass1_mean": 0.47413333333333335,
+      "pass1_sd": 0.005619015334854789,
+      "pass5_mean": 0.64,
+      "per_seed": [
+        {
+          "covered": 82,
+          "pass1": 0.48000000000000004,
+          "pass5": 0.656,
+          "pass_at_k": [
+            0.48000000000000004,
+            0.5735999999999999,
+            0.6160000000000002,
+            0.6399999999999999,
+            0.656
+          ],
+          "successes": 300,
+          "tasks": 125
+        },
+        {
+          "covered": 80,
+          "pass1": 0.46880000000000005,
+          "pass5": 0.64,
+          "pass_at_k": [
+            0.46880000000000005,
+            0.5559999999999999,
+            0.5968000000000002,
+            0.6207999999999998,
+            0.64
+          ],
+          "successes": 293,
+          "tasks": 125
+        },
+        {
+          "covered": 78,
+          "pass1": 0.4736,
+          "pass5": 0.624,
+          "pass_at_k": [
+            0.4736,
+            0.5568000000000001,
+            0.5928000000000001,
+            0.6112,
+            0.624
+          ],
+          "successes": 296,
+          "tasks": 125
+        }
+      ]
+    }
+  },
+  "recommended": "W0",
+  "rule": "retain W0 unless selected candidate task-cluster interval lower bound >0; dev selection, not independent significance proof",
+  "screening_group_count": 8,
+  "selected_weights": {
+    "W0": {
+      "helpful": 1.0,
+      "neutral_failure": 0.25,
+      "reviewer_rescued_strong": 1.0,
+      "strong_causal_v7": 1.0
+    },
+    "W3": {
+      "helpful": 1.0,
+      "neutral_failure": 0.5,
+      "reviewer_rescued_strong": 1.0,
+      "strong_causal_v7": 1.0
+    },
+    "W6": {
+      "helpful": 1.0,
+      "neutral_failure": 0.5,
+      "reviewer_rescued_strong": 1.0,
+      "strong_causal_v7": 1.5
+    }
+  },
+  "selection_scope": "APPS dev125 only; no target test-set scores used",
+  "status": "completed"
+}

@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "dev": {
+      "compacted": 7,
+      "examples": 39,
+      "labels": {
+        "helpful": 5,
+        "neutral_failure": 28,
+        "strong_causal_v7": 6
+      },
+      "weights": {
+        "0.25": 28,
+        "1.0": 11
+      }
+    },
+    "train": {
+      "compacted": 46,
+      "examples": 296,
+      "labels": {
+        "helpful": 70,
+        "neutral_failure": 168,
+        "reviewer_rescued_strong": 20,
+        "strong_causal_v7": 38
+      },
+      "weights": {
+        "0.25": 168,
+        "1.0": 128
+      }
+    }
+  },
+  "task_status": {
+    "initial_pass_skip": 635,
+    "invalid_teacher": 30,
+    "local_rescued": 20,
+    "teacher_completed": 315
+  },
+  "elapsed_seconds": 10690.961409922922,
+  "identity": "a32fbc61ae6856e91c2d5a8caf73914be67e97b36aced42cb3e2d299cc35ad17",
+  "status": "completed"
+}

@@ -1,0 +1,4 @@
+split,source,screened,local,sent,failed_revision,invalid,teacher,retained,T1,T2a,T2b,T3
+train,875,554,20,301,294,25,276,296,38,70,20,168
+dev,125,81,0,44,42,5,39,39,6,5,0,28
+total,1000,635,20,345,336,30,315,335,44,75,20,196

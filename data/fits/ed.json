@@ -1,0 +1,97 @@
+{
+  "status": "completed",
+  "global_step": 2368,
+  "expected_steps": 2368,
+  "epoch": 8.0,
+  "stats": {
+    "dev": {
+      "examples": 39,
+      "field_text_tokens": {
+        "concrete_evidence": 7584,
+        "root_cause": 5650
+      },
+      "field_token_scope": "unchanged retained raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 1834,
+      "over_legacy_2048": 0,
+      "target_token_delta": -9077,
+      "target_tokens": 13782,
+      "truncated_targets": 0,
+      "w6_target_tokens": 22859
+    },
+    "train": {
+      "examples": 296,
+      "field_text_tokens": {
+        "concrete_evidence": 51723,
+        "root_cause": 39210
+      },
+      "field_token_scope": "unchanged retained raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 2066,
+      "over_legacy_2048": 1,
+      "target_token_delta": -61179,
+      "target_tokens": 95147,
+      "truncated_targets": 0,
+      "w6_target_tokens": 156326
+    }
+  },
+  "library_versions": {
+    "bitsandbytes": "0.44.1",
+    "peft": "0.13.2",
+    "torch": "2.4.1",
+    "transformers": "4.46.3"
+  },
+  "adapter_sha256": "a00e58ab6b68578392dbda7563cf1316a2b5d37c2a5f5e1f3f90fc653d5333ad",
+  "duration_seconds": 2192.8124246601947,
+  "eval_metrics": {
+    "epoch": 8.0,
+    "eval_loss": 1.854932188987732,
+    "eval_runtime": 12.2007,
+    "eval_samples_per_second": 3.197,
+    "eval_steps_per_second": 3.197
+  },
+  "train_metrics": {
+    "epoch": 8.0,
+    "total_flos": 1.3249001867209114e+17,
+    "train_loss": 0.315658946475958,
+    "train_runtime": 2168.4173,
+    "train_samples_per_second": 1.092,
+    "train_steps_per_second": 1.092
+  },
+  "source_sha256": "0d1a84cc5e09eb659d7ec668d9bb76a8fe0ed92838f1dc0965be9476570a713f",
+  "config": {
+    "correction": false,
+    "epochs": 8,
+    "gradient_accumulation_steps": 1,
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "legacy_max_length": 2048,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_r": 16,
+    "loss_weights": "per-row relative weights normalized on frozen train to sum170",
+    "lr_scheduler_type": "linear",
+    "max_grad_norm": 1.0,
+    "max_length": 2112,
+    "max_length_reason": "additional format wrapper only; no truncation or input-content modification",
+    "operation": "native-edp-W6-matched-fields-v1",
+    "optimizer": "adamw_torch",
+    "outcome": false,
+    "per_device_train_batch_size": 1,
+    "quantization": "nf4_double_quant_bfloat16",
+    "selection": "final epoch, fixed previously selected learning rate; no new learning-rate search",
+    "shuffle": "Trainer seeded RandomSampler",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "target_token_budget": 761176,
+    "warmup_steps": 0,
+    "weight_decay": 0.0
+  },
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "dataset": "ed"
+}

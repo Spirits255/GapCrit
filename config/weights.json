@@ -1,0 +1,56 @@
+{
+  "W0": {
+    "helpful": 1.0,
+    "neutral_failure": 0.25,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W1": {
+    "helpful": 1.0,
+    "neutral_failure": 0.05,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W2": {
+    "helpful": 1.0,
+    "neutral_failure": 0.1,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W3": {
+    "helpful": 1.0,
+    "neutral_failure": 0.5,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W4": {
+    "helpful": 1.0,
+    "neutral_failure": 1.0,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W6": {
+    "helpful": 1.0,
+    "neutral_failure": 0.5,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.5
+  },
+  "W7": {
+    "helpful": 1.5,
+    "neutral_failure": 0.5,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.0
+  },
+  "W8": {
+    "helpful": 1.5,
+    "neutral_failure": 0.5,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.5
+  },
+  "W9": {
+    "helpful": 1.0,
+    "neutral_failure": 0.25,
+    "reviewer_rescued_strong": 1.0,
+    "strong_causal_v7": 1.5
+  }
+}

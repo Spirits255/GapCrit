@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this implementation or the accompanying results, please cite the GapCrit work using the metadata below."
+type: software
+title: "GapCrit: Capability-Gap Routing and Execution-Grounded Utility Weighting for Offline Code Critic Training"
+authors:
+  - name: "Anonymous Authors"

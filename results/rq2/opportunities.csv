@@ -1,0 +1,5 @@
+dataset,prompt,visible,stopped_a,stopped_b,both,only_a,only_b,neither,net
+humaneval,original,102,0,6,1,1,0,0,2
+mbppplus,original,304,5,18,46,1,0,0,47
+apps500,original,1834,1,463,41,17,0,0,58
+apps500,_rem,1834,4,208,34,6,0,0,40

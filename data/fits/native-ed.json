@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "global_step": 2568,
+  "expected_steps": 2568,
+  "epoch": 8.0,
+  "stats": {
+    "dev": {
+      "examples": 44,
+      "field_text_tokens": {
+        "concrete_evidence": 8265,
+        "root_cause": 6143
+      },
+      "field_token_scope": "independent raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 2112,
+      "over_legacy_2048": 4,
+      "target_tokens": 15030,
+      "truncated_targets": 0
+    },
+    "train": {
+      "examples": 321,
+      "field_text_tokens": {
+        "concrete_evidence": 57810,
+        "root_cause": 43006
+      },
+      "field_token_scope": "independent raw field-value encodings; target_tokens includes actual JSON/chat tokens",
+      "max_sequence": 2112,
+      "over_legacy_2048": 22,
+      "target_tokens": 105381,
+      "truncated_targets": 0
+    }
+  },
+  "library_versions": {
+    "bitsandbytes": "0.44.1",
+    "peft": "0.13.2",
+    "torch": "2.4.1",
+    "transformers": "4.46.3"
+  },
+  "adapter_sha256": "93085222474f9c0e9822850c28492edd913efd8d987410df9a5984f36c203f5e",
+  "duration_seconds": 2368.4402868810575,
+  "eval_metrics": {
+    "epoch": 8.0,
+    "eval_loss": 1.0092530250549316,
+    "eval_runtime": 14.1717,
+    "eval_samples_per_second": 3.105,
+    "eval_steps_per_second": 3.105
+  },
+  "train_metrics": {
+    "epoch": 8.0,
+    "total_flos": 1.4850476303351808e+17,
+    "train_loss": 0.21969899281459015,
+    "train_runtime": 2341.6205,
+    "train_samples_per_second": 1.097,
+    "train_steps_per_second": 1.097
+  },
+  "source_sha256": "7018779ac4de9442cfe653c776887df3b6c14a690967b207a918f8e8915aba3d",
+  "config": {
+    "correction": false,
+    "epochs": 8,
+    "gradient_accumulation_steps": 1,
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "legacy_max_length": 2048,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_r": 16,
+    "loss_weights": [
+      1.0,
+      0.25
+    ],
+    "lr_scheduler_type": "linear",
+    "max_grad_norm": 1.0,
+    "max_length": 2112,
+    "max_length_reason": "additional format wrapper only; no truncation or input-content modification",
+    "optimizer": "adamw_torch",
+    "outcome": false,
+    "per_device_train_batch_size": 1,
+    "quantization": "nf4_double_quant_bfloat16",
+    "selection": "final epoch, fixed previously selected learning rate; no new learning-rate search",
+    "shuffle": "Trainer seeded RandomSampler",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "target_token_budget": 843048,
+    "warmup_steps": 0,
+    "weight_decay": 0.0
+  },
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "dataset": "native-ed"
+}

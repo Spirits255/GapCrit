@@ -1,0 +1,97 @@
+{
+  "status": "completed",
+  "global_step": 2368,
+  "expected_steps": 2368,
+  "epoch": 8.0,
+  "stats": {
+    "dev": {
+      "examples": 39,
+      "field_text_tokens": {
+        "concrete_evidence": 8751,
+        "repair_plan": 10573,
+        "root_cause": 6639
+      },
+      "field_token_scope": "independent raw field-value encodings; targets include JSON/chat tokens",
+      "max_sequence": 2575,
+      "over_legacy_2048": 14,
+      "over_source_2112": 13,
+      "target_tokens": 26827,
+      "truncated_targets": 0
+    },
+    "train": {
+      "examples": 296,
+      "field_text_tokens": {
+        "concrete_evidence": 59458,
+        "repair_plan": 71041,
+        "root_cause": 46222
+      },
+      "field_token_scope": "independent raw field-value encodings; targets include JSON/chat tokens",
+      "max_sequence": 2595,
+      "over_legacy_2048": 112,
+      "over_source_2112": 101,
+      "target_tokens": 183438,
+      "truncated_targets": 0
+    }
+  },
+  "library_versions": {
+    "bitsandbytes": "0.44.1",
+    "peft": "0.13.2",
+    "torch": "2.4.1",
+    "transformers": "4.46.3"
+  },
+  "adapter_sha256": "4bea7feca1d69e9c2757cf2a6e80eed5a900b9e43ccddd5bafe38387d021c099",
+  "duration_seconds": 2717.521381560946,
+  "eval_metrics": {
+    "epoch": 8.0,
+    "eval_loss": 1.2845211029052734,
+    "eval_runtime": 14.1864,
+    "eval_samples_per_second": 2.749,
+    "eval_steps_per_second": 2.749
+  },
+  "train_metrics": {
+    "epoch": 8.0,
+    "total_flos": 1.7308555723348378e+17,
+    "train_loss": 0.3943650269176106,
+    "train_runtime": 2691.6944,
+    "train_samples_per_second": 0.88,
+    "train_steps_per_second": 0.88
+  },
+  "source_sha256": "27f44145b6690c3405f0bcd612d4009ced7a1d76746f04ca9302801057b3748c",
+  "config": {
+    "correction": false,
+    "epochs": 8,
+    "gradient_accumulation_steps": 1,
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "legacy_max_length": 2048,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_r": 16,
+    "loss_weights": "byte-identical frozen W6 normalized per-row weights",
+    "lr_scheduler_type": "linear",
+    "max_grad_norm": 1.0,
+    "max_length": 2624,
+    "max_length_reason": "native target tokenizer; unchanged full source texts and targets",
+    "operation": "native-edp-w6-fixed-corpus-deepseek67b-v1",
+    "optimizer": "adamw_torch",
+    "outcome": false,
+    "per_device_train_batch_size": 1,
+    "quantization": "nf4_double_quant_bfloat16",
+    "selection": "final epoch, fixed previously selected learning rate; no new learning-rate search",
+    "shuffle": "Trainer seeded RandomSampler",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "target_token_budget": 1467504,
+    "warmup_steps": 0,
+    "weight_decay": 0.0
+  },
+  "model_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+  "dataset": "deepseek"
+}

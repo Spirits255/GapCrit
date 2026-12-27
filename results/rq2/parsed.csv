@@ -1,0 +1,9 @@
+prompt,scope,stage,n,tasks,w0,no_local,delta_pp,low,high
+original,first,first_recovered,802,350,54,24,3.74064838,1.71567011,6.0213226
+original,first,full,802,350,68,36,3.99002494,1.70598085,6.53983353
+original,both_prompts,first_recovered,603,293,49,21,4.64344942,2.10010506,7.56302521
+original,both_prompts,full,603,293,62,32,4.97512438,2.0376109,8.2215317
+reminder,first,first_recovered,1195,416,72,40,2.67782427,1.17845118,4.2662116
+reminder,first,full,1196,416,95,67,2.34113712,0.74503311,4.0239726
+reminder,both_prompts,first_recovered,603,293,47,31,2.65339967,0.31948882,5.13245033
+reminder,both_prompts,full,603,293,63,49,2.32172471,-0.34305317,5.12432314

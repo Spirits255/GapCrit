@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "global_step": 550,
+  "expected_steps": 550,
+  "epoch": 5,
+  "train_examples": 874,
+  "dev_examples": 0,
+  "target_tokens": 495141,
+  "duration_seconds": 71501.36078645708,
+  "train_loss": 0.03230984875122226,
+  "normalization_length": 2176,
+  "source_sha256": "73b01532ba29e85f4e6ff0087455cb6724abe208091ce3973e7d380663c897d8",
+  "config": {
+    "accumulation": 8,
+    "beta": 0.1,
+    "epochs": 5,
+    "lr": 1e-06,
+    "max_updates": null,
+    "method": "rco",
+    "seed": 0
+  },
+  "dataset": "rco"
+}

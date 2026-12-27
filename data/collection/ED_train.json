@@ -1,0 +1,1928 @@
+[
+  {
+    "task_id": "APPS/train/0008",
+    "line": 1,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0017",
+    "line": 2,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0028",
+    "line": 3,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0034",
+    "line": 4,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0046",
+    "line": 5,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0050",
+    "line": 6,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0062",
+    "line": 7,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0065",
+    "line": 8,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0070",
+    "line": 9,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0071",
+    "line": 10,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0096",
+    "line": 11,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0097",
+    "line": 12,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0104",
+    "line": 13,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0107",
+    "line": 14,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0109",
+    "line": 15,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0114",
+    "line": 16,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0120",
+    "line": 17,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0121",
+    "line": 18,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0510",
+    "line": 19,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0512",
+    "line": 20,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0529",
+    "line": 21,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0535",
+    "line": 22,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0536",
+    "line": 23,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0538",
+    "line": 24,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0545",
+    "line": 25,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0561",
+    "line": 26,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0565",
+    "line": 27,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0568",
+    "line": 28,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0573",
+    "line": 29,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0579",
+    "line": 30,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0580",
+    "line": 31,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0581",
+    "line": 32,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0589",
+    "line": 33,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0610",
+    "line": 34,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0619",
+    "line": 35,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0623",
+    "line": 36,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0636",
+    "line": 37,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0638",
+    "line": 38,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0643",
+    "line": 39,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0647",
+    "line": 40,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0649",
+    "line": 41,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0658",
+    "line": 42,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0674",
+    "line": 43,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0679",
+    "line": 44,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0681",
+    "line": 45,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0685",
+    "line": 46,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0717",
+    "line": 47,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0722",
+    "line": 48,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0736",
+    "line": 49,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0740",
+    "line": 50,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0745",
+    "line": 51,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0772",
+    "line": 52,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0782",
+    "line": 53,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0784",
+    "line": 54,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0787",
+    "line": 55,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0792",
+    "line": 56,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0805",
+    "line": 57,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0824",
+    "line": 58,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0831",
+    "line": 59,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0843",
+    "line": 60,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0870",
+    "line": 61,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0871",
+    "line": 62,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0883",
+    "line": 63,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0884",
+    "line": 64,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0899",
+    "line": 65,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0903",
+    "line": 66,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0904",
+    "line": 67,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0923",
+    "line": 68,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0936",
+    "line": 69,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0949",
+    "line": 70,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0954",
+    "line": 71,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0960",
+    "line": 72,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0962",
+    "line": 73,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/0968",
+    "line": 74,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0976",
+    "line": 75,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0977",
+    "line": 76,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/0984",
+    "line": 77,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1012",
+    "line": 78,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1027",
+    "line": 79,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1034",
+    "line": 80,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1039",
+    "line": 81,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1047",
+    "line": 82,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1049",
+    "line": 83,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1052",
+    "line": 84,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1053",
+    "line": 85,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1062",
+    "line": 86,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1073",
+    "line": 87,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1091",
+    "line": 88,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1110",
+    "line": 89,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1117",
+    "line": 90,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1120",
+    "line": 91,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1122",
+    "line": 92,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1134",
+    "line": 93,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1185",
+    "line": 94,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1186",
+    "line": 95,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1191",
+    "line": 96,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1194",
+    "line": 97,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1200",
+    "line": 98,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1210",
+    "line": 99,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1220",
+    "line": 100,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1229",
+    "line": 101,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1232",
+    "line": 102,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1234",
+    "line": 103,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1235",
+    "line": 104,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1237",
+    "line": 105,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1247",
+    "line": 106,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1255",
+    "line": 107,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1261",
+    "line": 108,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1265",
+    "line": 109,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1285",
+    "line": 110,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1292",
+    "line": 111,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1294",
+    "line": 112,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1296",
+    "line": 113,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1307",
+    "line": 114,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1309",
+    "line": 115,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1321",
+    "line": 116,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1325",
+    "line": 117,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1349",
+    "line": 118,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1388",
+    "line": 119,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1401",
+    "line": 120,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1405",
+    "line": 121,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1416",
+    "line": 122,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1418",
+    "line": 123,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1419",
+    "line": 124,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1421",
+    "line": 125,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1422",
+    "line": 126,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1431",
+    "line": 127,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1432",
+    "line": 128,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1434",
+    "line": 129,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1446",
+    "line": 130,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1469",
+    "line": 131,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1471",
+    "line": 132,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1477",
+    "line": 133,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1480",
+    "line": 134,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1500",
+    "line": 135,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1501",
+    "line": 136,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1509",
+    "line": 137,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1522",
+    "line": 138,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1555",
+    "line": 139,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1556",
+    "line": 140,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1558",
+    "line": 141,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1577",
+    "line": 142,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1592",
+    "line": 143,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1595",
+    "line": 144,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1596",
+    "line": 145,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/1602",
+    "line": 146,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1617",
+    "line": 147,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1636",
+    "line": 148,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1646",
+    "line": 149,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1655",
+    "line": 150,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/1667",
+    "line": 151,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2015",
+    "line": 152,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2025",
+    "line": 153,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2028",
+    "line": 154,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2039",
+    "line": 155,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2065",
+    "line": 156,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2072",
+    "line": 157,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2081",
+    "line": 158,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2084",
+    "line": 159,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2086",
+    "line": 160,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2105",
+    "line": 161,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2107",
+    "line": 162,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2125",
+    "line": 163,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2131",
+    "line": 164,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2140",
+    "line": 165,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2142",
+    "line": 166,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2143",
+    "line": 167,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2144",
+    "line": 168,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2163",
+    "line": 169,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2182",
+    "line": 170,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2200",
+    "line": 171,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2207",
+    "line": 172,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2211",
+    "line": 173,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2212",
+    "line": 174,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2218",
+    "line": 175,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2226",
+    "line": 176,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2227",
+    "line": 177,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2232",
+    "line": 178,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2239",
+    "line": 179,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2251",
+    "line": 180,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2259",
+    "line": 181,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2261",
+    "line": 182,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2262",
+    "line": 183,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2263",
+    "line": 184,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2285",
+    "line": 185,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2286",
+    "line": 186,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2288",
+    "line": 187,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2300",
+    "line": 188,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2307",
+    "line": 189,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2316",
+    "line": 190,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2323",
+    "line": 191,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2333",
+    "line": 192,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2341",
+    "line": 193,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2343",
+    "line": 194,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2351",
+    "line": 195,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2369",
+    "line": 196,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2370",
+    "line": 197,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2371",
+    "line": 198,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2373",
+    "line": 199,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2376",
+    "line": 200,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2381",
+    "line": 201,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2383",
+    "line": 202,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2385",
+    "line": 203,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2396",
+    "line": 204,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2560",
+    "line": 205,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2561",
+    "line": 206,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2597",
+    "line": 207,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2620",
+    "line": 208,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2622",
+    "line": 209,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2628",
+    "line": 210,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2631",
+    "line": 211,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2635",
+    "line": 212,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPS/train/2638",
+    "line": 213,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPS/train/2644",
+    "line": 214,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2593",
+    "line": 215,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2677",
+    "line": 216,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2684",
+    "line": 217,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2689",
+    "line": 218,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2744",
+    "line": 219,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2754",
+    "line": 220,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2769",
+    "line": 221,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2772",
+    "line": 222,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2783",
+    "line": 223,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2811",
+    "line": 224,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2844",
+    "line": 225,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2862",
+    "line": 226,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2863",
+    "line": 227,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2884",
+    "line": 228,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2885",
+    "line": 229,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2887",
+    "line": 230,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2891",
+    "line": 231,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2921",
+    "line": 232,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2923",
+    "line": 233,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2926",
+    "line": 234,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/2938",
+    "line": 235,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/2949",
+    "line": 236,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3005",
+    "line": 237,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3008",
+    "line": 238,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3059",
+    "line": 239,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3079",
+    "line": 240,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3087",
+    "line": 241,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3092",
+    "line": 242,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3120",
+    "line": 243,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3137",
+    "line": 244,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3149",
+    "line": 245,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3178",
+    "line": 246,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3183",
+    "line": 247,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3223",
+    "line": 248,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3227",
+    "line": 249,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3235",
+    "line": 250,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3240",
+    "line": 251,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3284",
+    "line": 252,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3309",
+    "line": 253,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3322",
+    "line": 254,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3335",
+    "line": 255,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3339",
+    "line": 256,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3345",
+    "line": 257,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3399",
+    "line": 258,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3421",
+    "line": 259,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3428",
+    "line": 260,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3437",
+    "line": 261,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3445",
+    "line": 262,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3486",
+    "line": 263,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3488",
+    "line": 264,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3490",
+    "line": 265,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3501",
+    "line": 266,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3515",
+    "line": 267,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3538",
+    "line": 268,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3559",
+    "line": 269,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3646",
+    "line": 270,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3714",
+    "line": 271,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3720",
+    "line": 272,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3745",
+    "line": 273,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3758",
+    "line": 274,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3821",
+    "line": 275,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3825",
+    "line": 276,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3830",
+    "line": 277,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3832",
+    "line": 278,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3843",
+    "line": 279,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3857",
+    "line": 280,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3898",
+    "line": 281,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/3917",
+    "line": 282,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3921",
+    "line": 283,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3923",
+    "line": 284,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/3984",
+    "line": 285,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4009",
+    "line": 286,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4025",
+    "line": 287,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4032",
+    "line": 288,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4043",
+    "line": 289,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4092",
+    "line": 290,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4093",
+    "line": 291,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4103",
+    "line": 292,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4125",
+    "line": 293,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4126",
+    "line": 294,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4130",
+    "line": 295,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4167",
+    "line": 296,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4169",
+    "line": 297,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4187",
+    "line": 298,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4199",
+    "line": 299,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4227",
+    "line": 300,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4273",
+    "line": 301,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4279",
+    "line": 302,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4309",
+    "line": 303,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4325",
+    "line": 304,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4378",
+    "line": 305,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4399",
+    "line": 306,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4400",
+    "line": 307,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4410",
+    "line": 308,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4412",
+    "line": 309,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4448",
+    "line": 310,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4468",
+    "line": 311,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4489",
+    "line": 312,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4533",
+    "line": 313,
+    "label": "ed_incremental",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4535",
+    "line": 314,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4564",
+    "line": 315,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4583",
+    "line": 316,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4632",
+    "line": 317,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4657",
+    "line": 318,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4658",
+    "line": 319,
+    "label": "reviewer_rescued_strong",
+    "loss_weight": 1.0
+  },
+  {
+    "task_id": "APPSIntro/4706",
+    "line": 320,
+    "label": "neutral_failure",
+    "loss_weight": 0.25
+  },
+  {
+    "task_id": "APPSIntro/4707",
+    "line": 321,
+    "label": "ed_helpful",
+    "loss_weight": 1.0
+  }
+]

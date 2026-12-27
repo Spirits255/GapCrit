@@ -1,0 +1,38 @@
+{
+  "baseline_keys": {
+    "cap": 0,
+    "echo": 0,
+    "n": 44,
+    "valid": 44
+  },
+  "baseline_original": {
+    "cap": 14,
+    "echo": 0,
+    "n": 44,
+    "valid": 0
+  },
+  "baseline_reminder": {
+    "cap": 0,
+    "echo": 5,
+    "n": 44,
+    "valid": 44
+  },
+  "tuned_keys": {
+    "cap": 0,
+    "echo": 0,
+    "n": 44,
+    "valid": 44
+  },
+  "tuned_original": {
+    "cap": 0,
+    "echo": 0,
+    "n": 44,
+    "valid": 44
+  },
+  "tuned_reminder": {
+    "cap": 0,
+    "echo": 0,
+    "n": 44,
+    "valid": 44
+  }
+}

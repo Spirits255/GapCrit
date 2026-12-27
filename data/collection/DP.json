@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "dev": {
+      "compacted": 6,
+      "examples": 41,
+      "labels": {
+        "dp_helpful": 5,
+        "dp_incremental": 10,
+        "neutral_failure": 25,
+        "reviewer_rescued_strong": 1
+      },
+      "weights": {
+        "0.25": 25,
+        "1.0": 16
+      }
+    },
+    "train": {
+      "compacted": 20,
+      "examples": 292,
+      "labels": {
+        "dp_helpful": 56,
+        "dp_incremental": 51,
+        "neutral_failure": 160,
+        "reviewer_rescued_strong": 25
+      },
+      "weights": {
+        "0.25": 160,
+        "1.0": 132
+      }
+    }
+  },
+  "task_status": {
+    "initial_pass_skip": 635,
+    "invalid_teacher": 32,
+    "local_rescued": 26,
+    "teacher_completed": 307
+  },
+  "elapsed_seconds": 8128.487360315863,
+  "identity": "d084e8172a4f06f4c966a8cb82d6e6f5c94bb83d41174341ee23ee909875660b",
+  "status": "completed"
+}

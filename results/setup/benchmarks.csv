@@ -1,0 +1,4 @@
+dataset,tasks,visible,strict
+humaneval,164,Base,Base + EvalPlus
+mbppplus,378,Base,Base + EvalPlus
+apps500,500,public examples,all official

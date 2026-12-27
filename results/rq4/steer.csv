@@ -1,0 +1,4 @@
+stage,gapcrit,steer_sft,detected_both_parsed,paired_net
+round1,571,545,1805,25
+before,584,572,1805,11
+full,595,599,1805,-5

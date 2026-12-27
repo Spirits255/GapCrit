@@ -1,0 +1,54 @@
+{
+  "status": "completed",
+  "global_step": 6952,
+  "expected_steps": 6952,
+  "versions": {
+    "accelerate": "1.0.1",
+    "bitsandbytes": "0.44.1",
+    "peft": "0.13.2",
+    "torch": "2.4.1",
+    "transformers": "4.46.3"
+  },
+  "train_metrics": {
+    "epoch": 8.0,
+    "train_loss": 0.07342378354599431,
+    "train_runtime": 5150.3974,
+    "train_samples_per_second": 1.35,
+    "train_steps_per_second": 1.35
+  },
+  "observed": {
+    "checkpoint_seconds": 59.243242462631315,
+    "prompt": 5728512,
+    "target": 873800
+  },
+  "timings": {
+    "allocated_gpu_hours": 1.4433713311291971,
+    "checkpoint_in_loop": 59.243242462631315,
+    "data_and_encoding": 5.068581028142944,
+    "dev": 30.260795273119584,
+    "export": 0.6259047368075699,
+    "initialization": 8.809328698785976,
+    "net_seconds_per_step": 0.7323680902673245,
+    "net_tokens_per_second": 1296.751821108086,
+    "reload": 0.7059763271827251,
+    "total": 5196.13679206511,
+    "total_without_dev": 5165.8759967919905,
+    "train_loop": 5150.666206001071,
+    "train_without_checkpoint": 5091.42296353844
+  },
+  "source_sha256": "72e3572a927cf1d099a561d2e7ab7892a2bcd1246980af119fdbc9b51174c1b6",
+  "config": {
+    "bf16": true,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 0.0001,
+    "lr_scheduler_type": "linear",
+    "max_grad_norm": 1.0,
+    "num_train_epochs": 8,
+    "per_device_train_batch_size": 1,
+    "save_steps": 100,
+    "seed": 0,
+    "warmup_steps": 0,
+    "weight_decay": 0.0
+  },
+  "dataset": "ctrl-sft"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "global_step": 67,
+  "expected_steps": 67,
+  "epoch": 1,
+  "train_examples": 67,
+  "dev_examples": 0,
+  "target_tokens": 23463,
+  "duration_seconds": 571.4121592701413,
+  "train_loss": 0.6493226899139917,
+  "normalization_length": 2176,
+  "source_sha256": "ab1d53b314a58289d440ec922658c2f655f5b1e3ee84aef02a912466b15bfd59",
+  "config": {
+    "accumulation": 1,
+    "beta": 0.1,
+    "epochs": 1,
+    "lr": 1e-06,
+    "max_updates": null,
+    "method": "steer-dpo",
+    "seed": 0
+  },
+  "dataset": "steer-dpo",
+  "parent": "steer-sft"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "global_step": 6952,
+  "expected_steps": 6952,
+  "epoch": 8,
+  "train_examples": 869,
+  "dev_examples": 122,
+  "target_tokens": 109090,
+  "duration_seconds": 21097.8004208419,
+  "train_loss": 0.046645673369990204,
+  "normalization_length": 4608,
+  "source_sha256": "f890c7ad5a939116122cebd2c7956d4c5a296cd17099bc9cc9608cba8b6746be",
+  "config": {
+    "accumulation": 1,
+    "beta": 0.0,
+    "epochs": 8,
+    "lr": 0.0001,
+    "max_updates": null,
+    "method": "ctrl-sft",
+    "seed": 0
+  },
+  "dataset": "ctrl-grpo-parent"
+}

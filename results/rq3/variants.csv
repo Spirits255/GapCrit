@@ -1,0 +1,4 @@
+mode,local_calls,local_input,local_output,checks
+full,8135,8003915,1684454,6624
+conditional,5523,5088491,1080508,4864
+skip_projection,3095,2179983,557088,2989
