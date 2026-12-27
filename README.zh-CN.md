@@ -4,9 +4,26 @@
 
 GapCrit 训练代码审查模型，让它提供能帮助固定代码生成模型修复程序的反馈。离线采集时，先由本地审查模型尝试指导修复，再将困难样本交给教师模型。不同反馈条件下的程序执行结果决定监督样本的训练权重。
 
-## 在本地核验论文结果
+## GPU 全量训练与评估
 
-进入仓库根目录，建议使用 Python 3.11 和独立虚拟环境。
+下面的 CPU 命令只核验仓库中已保存的结果表与记录是否一致，不会训练模型，也不会发起新的评估调用。
+
+重新运行训练和评估矩阵需要 Linux 与 CUDA、分开的训练和推理环境、本地 Qwen2.5-Coder-7B-Instruct 和 DeepSeek-Coder-6.7B-Instruct 模型快照，以及单独提供的 `gapcrit-inputs.zip`。推理加载器要求至少 24,000 MiB 空闲显存。请先阅读[完整复现指南](docs/reproduction.md)中的固定依赖、模型路径和安全说明，再运行模型生成的代码。
+
+从仓库以外取得输入包，并按指南安装输入包、设置模型路径和 Python 解释器后，先检查计划，再运行完整矩阵：
+
+```bash
+python3 -B scripts/assets.py install /path/to/gapcrit-inputs.zip
+python3 -B scripts/matrix.py plan --work work/full
+python3 -B scripts/matrix.py run --work work/full \
+  --train-python "$TRAIN_PYTHON" --inference-python "$INFERENCE_PYTHON"
+```
+
+该流程包含 36 个训练阶段、一次 44 例 DeepSeek 提示词试验和 110 组评估，使用历史冻结输入重新训练并评估。它不会重新采集原始训练数据。模型快照和输入归档不包含在本仓库中，归档大小与校验和见[资源清单](config/assets.json)。
+
+## 在 CPU 上核验已存结果
+
+此步骤用于检查结果文件和分析代码的一致性，不能代替 GPU 实验重跑。进入仓库根目录，建议使用 Python 3.11 和独立虚拟环境。
 
 ```bash
 python3 -m pip install -r requirements.txt

@@ -8,9 +8,26 @@ GapCrit trains a code reviewer to give feedback that a fixed coder can use. Duri
 
 This repository contains the implementation and reported results, including ablations, six training baselines, development runs, and transfer to DeepSeek-Coder. The [run index](config/experiments.csv) links 110 evaluation groups to their inputs, training records, decisions, and scores.
 
-## Reproduce all result tables on CPU
+## Full experiment rerun on GPU
 
-From the repository root, with Python 3.11 and a fresh virtual environment, run
+The CPU command below is an audit of the archived results. It checks that the checked-in tables are consistent with the saved records. It does not train models or make fresh evaluation calls.
+
+To rerun the training and evaluation matrix, you need Linux with CUDA, separate training and inference environments, local Qwen2.5-Coder-7B-Instruct and DeepSeek-Coder-6.7B-Instruct snapshots, and the separately distributed `gapcrit-inputs.zip` archive. The inference loader requires at least 24,000 MiB of free GPU memory. Follow the pinned setup and safety instructions in the [full reproduction guide](docs/reproduction.md) before running model-generated code.
+
+After downloading the input archive separately and following the guide to install it and configure the model paths and Python interpreters, inspect and run the full matrix:
+
+```bash
+python3 -B scripts/assets.py install /path/to/gapcrit-inputs.zip
+python3 -B scripts/matrix.py plan --work work/full
+python3 -B scripts/matrix.py run --work work/full \
+  --train-python "$TRAIN_PYTHON" --inference-python "$INFERENCE_PYTHON"
+```
+
+This schedules 36 fits, a 44-case DeepSeek prompt pilot, and 110 evaluation groups. It retrains and reevaluates from the frozen historical inputs. It does not recollect the original training data. Model snapshots and the input archive are not stored in this repository. The [asset manifest](config/assets.json) records archive sizes and checksums.
+
+## Audit archived result tables on CPU
+
+This audit checks the published tables against the compact records and an independent reference export. It is useful for checking result-file integrity and analysis code, but it is not a rerun of the GPU experiments. From the repository root, with Python 3.11 and a fresh virtual environment, run
 
 ```bash
 python3 -m pip install -r requirements.txt

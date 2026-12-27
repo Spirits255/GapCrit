@@ -2,7 +2,9 @@
 
 Run all commands from the repository root on Linux. Python 3.11 is recommended for analysis. Use ordinary Python with assertions enabled. The compact audit needs only NumPy. The two optional archives contain text and code and are kept outside version control.
 
-## 1. Recalculate the published numbers
+## 1. Audit the archived result tables on CPU
+
+This verifies that the published CSV tables agree with the compact recorded observations and an independent reference export. It does not rerun model training or generate fresh evaluation samples. Use section 3 for the GPU training and evaluation rerun.
 
 ```bash
 python3 -m venv .venv
@@ -40,7 +42,7 @@ python3 -B reproduce.py --check --verify-inputs --from-traces
 
 The experiment check loads task sets, initializes verifiers, tests representative trajectories and checks training counts. Full replay uses four CPU workers. It reconstructs every controller decision with saved generations and verifier outcomes, compares all 110 decision files after decompression, then recomputes the result tables. Missing recorded outcomes stop replay. These checks make no API calls and do not execute generated solutions. Omit `--check` to retain regenerated decisions under `work/replay_decisions/`.
 
-## 3. Train and evaluate
+## 3. Rerun training and evaluation on GPU
 
 **Execution safety.** Fresh evaluation, candidate generation, collection and GRPO can execute untrusted Python programs. Run them in a disposable, resource-limited environment. Isolate the verifier from external networks, credentials and personal files. The built-in timeouts and process limits alone do not provide a security boundary. Use only trusted model snapshots.
 
@@ -79,7 +81,7 @@ python3 -B scripts/matrix.py run --work work/study \
   --train-python "$TRAIN_PYTHON" --inference-python "$INFERENCE_PYTHON"
 ```
 
-The full plan schedules 36 fits in dependency order, the 44-case DeepSeek prompt pilot and 110 evaluations. Completed stages have markers and are skipped on a subsequent run. Use a fresh working directory for a new run or after an incomplete stage. Keep the original directory if you need its logs.
+The full plan schedules 36 fits in dependency order, the 44-case DeepSeek prompt pilot and 110 evaluations. This reruns training and evaluation using the frozen historical inputs and initial drafts from the inputs archive. It does not recollect the original training data. Completed stages have markers and are skipped on a subsequent run. Use a fresh working directory for a new run or after an incomplete stage. Keep the original directory if you need its logs.
 
 Evaluation starts from the shared frozen draft and its recorded initial tests. Subsequent calls and tests are fresh. Untuned conditions disable the corresponding reviewer adapter. The runner writes fits, evaluations, decisions and evaluation tables under the selected working directory. The offline costs in the repository describe the historical runs. Sampling, hardware, software and model-service changes can alter new results.
 

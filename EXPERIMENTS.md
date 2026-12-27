@@ -1,6 +1,6 @@
 # Experiment index
 
-Use the printed table numbers below, or filter the [run index](config/experiments.csv) by dataset and method. The [runner](scripts/experiment.py) trains and evaluates models. The [replay module](analysis/traces.py) derives decisions from archived model calls and tests. The [CPU entry point](reproduce.py) reconstructs all tables from the compact records.
+Use the printed table numbers below, or filter the [run index](config/experiments.csv) by dataset and method. The [runner](scripts/experiment.py) trains and evaluates models on GPU. The [replay module](analysis/traces.py) derives decisions from archived model calls and tests. The [CPU audit](reproduce.py) checks and reconstructs tables from compact records. It verifies archived results and does not rerun the GPU experiments.
 
 Table 1 is a literature survey. Tables 2–7 describe the protocol and data. The index links these definitions to the implementation and observations that use them. The remaining tables cover the reported results and appendix.
 
